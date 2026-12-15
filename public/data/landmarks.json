@@ -1,0 +1,162 @@
+[
+ {
+  "name": "Pont del Petroli",
+  "school": "IES Badalona VII",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2018-2019/PONT_DEL_PETROLI.zip",
+  "view": 420,
+  "desc": {
+   "ca": "Antic pantalà on descarregaven els petroliers, obert com a passeig sobre el mar el 2009.",
+   "es": "Antiguo pantalán donde descargaban los petroleros, abierto como paseo sobre el mar en 2009.",
+   "en": "A former oil-tanker jetty, reopened in 2009 as a walkway over the sea."
+  },
+  "x": 54.0,
+  "y": -1026.6
+ },
+ {
+  "name": "Fàbrica de l'Anís del Mono",
+  "school": "Maristes Champagnat",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2018-2019/ANÍS_DEL_MONO.zip",
+  "desc": {
+   "ca": "La fàbrica d'on surt, des del segle XIX, l'anís més conegut de Badalona.",
+   "es": "La fábrica de la que sale, desde el siglo XIX, el anís más conocido de Badalona.",
+   "en": "The factory that has made Badalona's best-known anise liqueur since the 19th century."
+  },
+  "x": -51.4,
+  "y": -953.9
+ },
+ {
+  "name": "Termes romanes de Baetulo",
+  "school": "IES Pau Casals",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2018-2019/TERMES_ROMANES.zip",
+  "desc": {
+   "ca": "Les termes de la ciutat romana de Baetulo, que es visiten al Museu de Badalona.",
+   "es": "Las termas de la ciudad romana de Baetulo, que se visitan en el Museu de Badalona.",
+   "en": "The baths of the Roman town of Baetulo, now part of the Museu de Badalona."
+  },
+  "x": 57.0,
+  "y": 238.0
+ },
+ {
+  "name": "Palau Olímpic",
+  "school": "IES Júlia Minguell",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2022-2023/MB - INS Júlia Minguell_Pavelló Olímpic Badalona.zip",
+  "view": 450,
+  "desc": {
+   "ca": "Pavelló de bàsquet dels Jocs Olímpics de 1992 i casa del Joventut.",
+   "es": "Pabellón de baloncesto de los Juegos Olímpicos de 1992 y casa del Joventut.",
+   "en": "The basketball arena of the 1992 Olympics and home of Joventut Badalona."
+  },
+  "x": -1261.5,
+  "y": -822.2
+ },
+ {
+  "name": "Monestir de Sant Jeroni de la Murtra",
+  "school": "IES Pompeu Fabra",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2022-2023/MB - INS Pompeu Fabra_Sant Jeroni de la Murtra.rar",
+  "view": 420,
+  "desc": {
+   "ca": "Monestir jerònim del segle XV a la serralada de Marina.",
+   "es": "Monasterio jerónimo del siglo XV en la sierra de Marina.",
+   "en": "A 15th-century Hieronymite monastery in the Serralada de Marina hills."
+  },
+  "x": -2206.5,
+  "y": 2229.0
+ },
+ {
+  "name": "La Llauna",
+  "school": "IES La Llauna",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2018-2019/LA_LLAUNA.zip",
+  "desc": {
+   "ca": "Antiga fàbrica de llaunes convertida en institut per Enric Miralles i Carme Pinós.",
+   "es": "Antigua fábrica de latas convertida en instituto por Enric Miralles y Carme Pinós.",
+   "en": "A former tin-can factory turned into a secondary school by Enric Miralles and Carme Pinós."
+  },
+  "x": -190.7,
+  "y": -795.6
+ },
+ {
+  "name": "Ca l'Arnús",
+  "school": "CES Joan Maragall",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2022-2023/MB - CES Joan Maragall_Ca l'Arnús.zip",
+  "x": 585.6,
+  "y": 711.5
+ },
+ {
+  "name": "Can Miravitges",
+  "school": "IE Llibertat",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2022-2023/MB - IE Llibertat_Can Miravitges.zip",
+  "x": -398.5,
+  "y": 2781.2
+ },
+ {
+  "name": "Torre Vella",
+  "school": "Col·legi Cultural",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2018-2019/TORRE_VELLA.zip",
+  "x": -22.1,
+  "y": 278.2
+ },
+ {
+  "name": "Torre Mena",
+  "school": "IE Turó d'en Caritg",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2022-2023/MB - IE Turó d'en Caritg_Torre Mena.rar",
+  "x": -2349.7,
+  "y": -1313.9
+ },
+ {
+  "name": "Can Cabanyes",
+  "school": "IES Enric Borràs",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2022-2023/MB - INS Enric Borràs_Can Cabanyes.rar",
+  "x": -1002.9,
+  "y": -174.0
+ },
+ {
+  "name": "Casa Agustí",
+  "school": "Escoles Minguella",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2022-2023/MB - Escoles Minguella_Casa Agustí.zip",
+  "x": -610.9,
+  "y": -541.9
+ },
+ {
+  "name": "Estació de Badalona",
+  "school": "Col·legi Sant Andreu",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2018-2019/ESTACIÓ_DE_TREN.zip",
+  "x": 171.3,
+  "y": -478.2
+ },
+ {
+  "name": "BCIN",
+  "school": "Col·legi Badalonès",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2018-2019/BCIN.zip",
+  "x": 880.8,
+  "y": 1260.1
+ },
+ {
+  "name": "Màgic Badalona",
+  "school": "Escola Betúlia",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2018-2019/CENTRE_MÀGIC.zip",
+  "view": 450,
+  "x": -1442.2,
+  "y": -733.9
+ },
+ {
+  "name": "El Viver",
+  "school": "IES Eugeni d'Ors",
+  "url": "http://bdnlab.org/files/Menuda_Badalona/2018-2019/EL_VIVER.zip",
+  "x": 161.4,
+  "y": 250.2
+ },
+ {
+  "name": "Les Tres Xemeneies",
+  "school": "",
+  "url": "",
+  "model": "xemeneies",
+  "view": 900,
+  "desc": {
+   "ca": "Les xemeneies de l'antiga central tèrmica del Besòs, de 200 metres, a tocar de Badalona.",
+   "es": "Las chimeneas de la antigua central térmica del Besòs, de 200 metros, junto a Badalona.",
+   "en": "The 200-metre chimneys of the former Besòs power station, just across the city boundary."
+  },
+  "x": -966.8,
+  "y": -2563.1
+ }
+]

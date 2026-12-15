@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Badalona Maqueta Virtual</title>
+<meta name="claude:search" content="Interactive low-poly 3D scale model of Badalona built from open cadastre and OpenStreetMap data. Fly over the city, zoom to street level, follow the real time of day and current weather (sun position, clouds, rain, fog), or set them by hand, and change the season. Landmark buildings link to student-made scale-model kits. Similar to a city maquette or 3D city map viewer.">
+<meta name="description" content="Maqueta 3D interactiva de Badalona: vola per la ciutat, baixa fins al carrer, canvia a vista nocturna i a l'estació de l'any.">
+<meta property="og:title" content="Badalona Maqueta Virtual">
+<meta property="og:description" content="Maqueta 3D interactiva de Badalona feta amb dades obertes.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23c8553d'/><path d='M6 25V14l5-3v14M13 25V8l6-3v20M21 25V13l5 2v10' fill='%23fff'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script async src="https://cdn.jsdelivr.net/npm/es-module-shims@1.10.0/dist/es-module-shims.js"></script>
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+<div id="app"></div>
+<div id="labels"></div>
+
+<header id="brand">
+  <h1>Badalona <span>Maqueta Virtual</span></h1>
+  <button id="btn-about" class="link" data-i18n="about">Sobre el projecte</button>
+</header>
+
+<div id="toolbar">
+  <button id="btn-landmarks" class="pill" data-i18n="landmarks">Edificis emblemàtics</button>
+  <div class="seg" id="seasons" role="group">
+    <button data-season="spring" data-i18n-title="spring" title="Primavera">🌸</button>
+    <button data-season="summer" data-i18n-title="summer" title="Estiu">☀️</button>
+    <button data-season="autumn" data-i18n-title="autumn" title="Tardor">🍂</button>
+    <button data-season="winter" data-i18n-title="winter" title="Hivern">❄️</button>
+  </div>
+  <button id="btn-wx" class="pill" title="Hora i temps" data-i18n-title="wxTitle">12:00 ☀️</button>
+  <button id="btn-night" class="pill icon" title="Nit" data-i18n-title="night">🌙</button>
+  <div class="seg" id="langs">
+    <button data-lang="ca">CA</button><button data-lang="es">ES</button><button data-lang="en">EN</button>
+  </div>
+</div>
+
+<div id="nav">
+  <button id="compass" title="Nord"><svg viewBox="0 0 40 40"><g id="needle"><path d="M20 5 L25 20 L20 18 L15 20Z" fill="#c8553d"/><path d="M20 35 L25 20 L20 22 L15 20Z" fill="#8a8f98"/><text x="20" y="4.5" font-size="6" text-anchor="middle" fill="#333" font-weight="700">N</text></g></svg></button>
+  <button id="btn-2d">2D</button>
+  <button id="btn-zin">+</button>
+  <button id="btn-zout">−</button>
+  <button id="btn-share" data-i18n="share">Comparteix</button>
+</div>
+
+<aside id="panel-landmarks" class="panel hidden">
+  <div class="panel-head"><h2 data-i18n="landmarks">Edificis emblemàtics</h2><button class="close">×</button></div>
+  <p class="small" data-i18n="landmarksIntro"></p>
+  <ul id="lm-list"></ul>
+</aside>
+
+<aside id="panel-wx" class="pop hidden">
+  <div class="panel-head"><h2 data-i18n="wxTitle">Hora i temps</h2><button class="close">×</button></div>
+  <button id="wx-live" class="pill"><i></i><span data-i18n="live">Ara a Badalona</span></button>
+  <div class="row"><span data-i18n="time">Hora</span><b id="wx-hour">12:00</b></div>
+  <input type="range" id="wx-slider" min="0" max="24" step="0.25" value="12">
+  <div class="row"><span data-i18n="weather">Temps</span><b id="wx-kind"></b></div>
+  <div class="seg" id="wx-kinds" role="group"></div>
+  <p class="small" id="wx-status"></p>
+</aside>
+
+<aside id="card" class="hidden"></aside>
+
+<div id="about" class="modal hidden">
+  <div class="modal-box">
+    <button class="close">×</button>
+    <div id="about-body"></div>
+  </div>
+</div>
+
+<div id="toast" class="hidden"></div>
+<div id="stream" class="hidden"></div>
+<div id="loading"><div class="ld-box"><h1>Badalona <span>Maqueta Virtual</span></h1><div class="bar"><i id="ld-bar"></i></div><p id="ld-text">…</p></div></div>
+<div id="attrib">© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · Catastro · <a href="#" id="attrib-more" data-i18n="sources">Fonts</a></div>
+
+<script>
+(function(){var c=document.createElement('canvas');var ok=!!(window.WebGL2RenderingContext&&c.getContext('webgl2'));
+if(!ok){document.addEventListener('DOMContentLoaded',function(){document.getElementById('ld-text').textContent='Aquest navegador no té WebGL 2 activat. Prova amb una versió recent de Chrome, Firefox, Safari o Edge. / This browser has no WebGL 2.';});}})();
+</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
