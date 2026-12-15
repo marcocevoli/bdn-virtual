@@ -2,6 +2,8 @@
 
 Interactive 3D scale model of Badalona (three.js, static site), inspired by the Helsinki low-poly viewer and Girona Maqueta Virtual.
 
+**Live site: https://marcocevoli.github.io/bdn-virtual/** (deployed from `public/` by `.github/workflows/pages.yml` on every push to `main`).
+
 - `public/` is the whole site: serve it with any static host (`python -m http.server -d public 8765`).
 - `scripts/build_data.py` rebuilds `public/data/` from open data (raw downloads are cached in `data-raw/`):
   OSM via Overpass (ODbL); Catastro INSPIRE BuildingPart (footprints, floors) and Building (year, use);
@@ -24,3 +26,7 @@ Like the Girona and Helsinki models, this is a maquette, not a photo-mesh: flat-
 - Terrain uses every second sample of the 10 m LiDAR grid (20 m), a quarter of the triangles; ground heights for cars, trees and lamps read the same grid.
 - Trees are split into 800 m cells, culled when out of view; trunks are 3-sided prisms drawn only within 2.6 km of the camera. Procedural forest and scrub are thinned (wider crowns keep the canopy). Tree shadows only at `q=high`.
 - LiDAR roof meshes are dropped on structures under 7 m (they catch the tree crowns above them).
+
+## Licence
+
+The code is released under the [MIT licence](LICENSE). The data in `public/data/` keeps the licences of its sources: OpenStreetMap-derived layers are © OpenStreetMap contributors under the ODbL; ICGC LiDAR and orthophoto derivatives are CC BY 4.0; Cadastre data is reused under the Dirección General del Catastro terms (attribution required). The Menuda Badalona model kits (CC BY-NC-SA 4.0) are linked, not included.
