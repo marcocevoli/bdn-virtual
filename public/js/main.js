@@ -489,9 +489,13 @@ function applyWeather() {
   if (weather) weather.set(wx);
   applyLighting();
 }
+let wxTries = 0;
 async function refreshLiveWeather() {
-  try { liveWx = await fetchLiveWeather(); liveWxState = 'ok'; }
-  catch (e) { liveWxState = 'off'; } // the artifact viewer and offline use block external requests
+  try { liveWx = await fetchLiveWeather(); liveWxState = 'ok'; wxTries = 0; }
+  catch (e) { // blocked (artifact viewer), offline, or too slow while the city loads: retry twice
+    if (liveWxState !== 'ok') liveWxState = 'off';
+    if (++wxTries < 3) setTimeout(refreshLiveWeather, 30000);
+  }
   if (state.wxMode === 'live') applyWeather(); else updateWxUI();
 }
 setInterval(refreshLiveWeather, 10 * 60 * 1000);
@@ -605,6 +609,7 @@ function frame(now) {
 // ------------------------------------------------------------------ boot
 async function boot() {
   applyLighting(); applyLang(); setSeason(state.season);
+  refreshLiveWeather(); // ask early, before the heavy loading starts
   progress(0, 0.05);
   const [m, hb] = await Promise.all([get('meta.json'), get('terrain.json')]);
   meta = m; [BX0, BY0, BX1, BY1] = meta.bbox;
@@ -643,7 +648,7 @@ async function boot() {
   window.__cam = camera; window.__bdn = { rail, traffic, trees, scene, renderer, get weather() { return weather; }, get chunks() { return chunks; }, terrain };
   buildLandmarks(await pL);
   weather = new Weather(scene, meta.bbox, { touch: isTouch }); weather.setShadows(quality !== 'low');
-  applyWeather(); applyLighting(true); setSeason(state.season); refreshLiveWeather();
+  applyWeather(); applyLighting(true); setSeason(state.season);
   const hv = params.get('v');
   if (hv) { const [x, y, d, p, a] = hv.split(',').map(Number); setView({ x, y, d, p: p * Math.PI / 180, a: a * Math.PI / 180 }); }
   else { setView({ x: 0, y: -400, d: 5200, p: 0.95, a: 0.35 }); animateTo({ x: 150, y: 0, d: 1500, p: 0.98, a: -0.25 }, 3500); }

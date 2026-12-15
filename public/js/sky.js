@@ -66,7 +66,7 @@ export function weatherParams(kind, live) {
 
 export async function fetchLiveWeather() {
   const url = `https://api.open-meteo.com/v1/forecast?latitude=${LAT}&longitude=${LON}&current=weather_code,cloud_cover,precipitation,wind_speed_10m,wind_direction_10m,temperature_2m&timezone=Europe%2FMadrid`;
-  const ac = new AbortController(); const to = setTimeout(() => ac.abort(), 7000);
+  const ac = new AbortController(); const to = setTimeout(() => ac.abort(), 20000);
   try {
     const r = await fetch(url, { signal: ac.signal }); if (!r.ok) throw new Error(r.status);
     const c = (await r.json()).current;
